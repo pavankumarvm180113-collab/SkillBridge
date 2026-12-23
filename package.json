@@ -1,0 +1,7 @@
+{
+  "name": "skillbridge",
+  "version": "1.0.0",
+  "scripts": { "start": "node server.js", "test": "node --test", "admin": "node server.js --make-admin" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^4.21.2" }
+}

@@ -1,0 +1,29 @@
+:root{--ink:#172554;--blue:#2747d9;--paper:#f3f5fb;--teach:#d8f3e8;--learn:#ffecbd;--line:#d5daea}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 'Source Sans 3',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.2}
+h1{font-size:2rem}
+header{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:14px 5%;background:var(--ink);color:#fff}
+.logo{font-size:1.4rem;font-weight:800;color:#fff;text-decoration:none;border-bottom:4px solid #ffc83d}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+nav a{color:#dbe2ff;text-decoration:none}
+nav a.on{color:#fff;font-weight:600;text-decoration:underline}
+main{max-width:1050px;margin:auto;padding:20px 5% 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;overflow-wrap:anywhere}
+.card h3{margin:0 0 6px}
+form{display:grid;gap:10px;margin:0 0 20px}
+.narrow{max-width:480px}
+label{display:grid;gap:3px;font-weight:600}
+input,select,textarea{font:inherit;width:100%;padding:9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:inherit}
+button,.btn{font:inherit;font-weight:600;padding:8px 15px;border:0;border-radius:7px;background:var(--blue);color:#fff;cursor:pointer;justify-self:start;text-decoration:none;display:inline-block}
+button.alt{background:#e5e9f8;color:var(--ink)}
+:focus-visible{outline:3px solid #ffc83d}
+.chip{display:inline-block;padding:2px 10px;margin:2px;border-radius:99px;background:var(--teach);font-size:.9rem}
+.chip.learn{background:var(--learn)}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;background:var(--line);display:block;margin-bottom:8px}
+.msgs{display:flex;flex-direction:column;gap:6px;max-height:50vh;overflow:auto;margin-bottom:12px}
+.msg{background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:12px;align-self:flex-start;max-width:80%;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.mine{align-self:flex-end;background:#dfe5ff}
+#toast{position:fixed;bottom:16px;left:50%;translate:-50% 0;margin:0;padding:10px 18px;border-radius:8px;background:var(--ink);color:#fff;z-index:2}
+#toast:empty{display:none}
